@@ -1,0 +1,253 @@
+{
+  "tool": "suite-builder",
+  "ledgerVersion": 1,
+  "entities": [
+    {
+      "id": "type:/",
+      "kind": "page-type",
+      "introducedAt": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69",
+      "cls": "HomePage",
+      "patterns": [
+        "/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69"
+      }
+    },
+    {
+      "id": "type:/legal-terms/",
+      "kind": "page-type",
+      "introducedAt": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69",
+      "cls": "LegalTermsPage",
+      "patterns": [
+        "/legal-terms/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69"
+      }
+    },
+    {
+      "id": "type:/*",
+      "kind": "page-type",
+      "introducedAt": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69",
+      "cls": "ItemPage",
+      "patterns": [
+        "/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69"
+      }
+    },
+    {
+      "id": "type:/solutions/",
+      "kind": "page-type",
+      "introducedAt": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69",
+      "cls": "SolutionsPage",
+      "patterns": [
+        "/solutions/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69"
+      }
+    },
+    {
+      "id": "type:/health/",
+      "kind": "page-type",
+      "introducedAt": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69",
+      "cls": "HealthPage",
+      "patterns": [
+        "/health/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69"
+      }
+    },
+    {
+      "id": "type:/property-casualty/",
+      "kind": "page-type",
+      "introducedAt": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69",
+      "cls": "PropertyCasualtyPage",
+      "patterns": [
+        "/property-casualty/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69"
+      }
+    },
+    {
+      "id": "type:/leadership-team/",
+      "kind": "page-type",
+      "introducedAt": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69",
+      "cls": "LeadershipTeamListPage",
+      "patterns": [
+        "/leadership-team/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69"
+      }
+    },
+    {
+      "id": "type:/resources/",
+      "kind": "page-type",
+      "introducedAt": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69",
+      "cls": "ResourcesPage",
+      "patterns": [
+        "/resources/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69"
+      }
+    },
+    {
+      "id": "type:/contact/",
+      "kind": "page-type",
+      "introducedAt": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69",
+      "cls": "ContactPage",
+      "patterns": [
+        "/contact/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69"
+      }
+    },
+    {
+      "id": "type:/terms-of-use/",
+      "kind": "page-type",
+      "introducedAt": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69",
+      "cls": "TermsOfUsePage",
+      "patterns": [
+        "/terms-of-use/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69"
+      }
+    },
+    {
+      "id": "type:/privacy-policy/",
+      "kind": "page-type",
+      "introducedAt": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69",
+      "cls": "PrivacyPolicyPage",
+      "patterns": [
+        "/privacy-policy/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69"
+      }
+    },
+    {
+      "id": "type:/leadership-team/*",
+      "kind": "page-type",
+      "introducedAt": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69",
+      "cls": "LeadershipTeamPage",
+      "patterns": [
+        "/leadership-team/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69"
+      }
+    },
+    {
+      "id": "type:/*#2",
+      "kind": "page-type",
+      "introducedAt": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69",
+      "cls": "PostPage",
+      "patterns": [
+        "/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69"
+      }
+    },
+    {
+      "id": "type:/*#3",
+      "kind": "page-type",
+      "introducedAt": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69",
+      "cls": "Post2Page",
+      "patterns": [
+        "/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69"
+      }
+    },
+    {
+      "id": "type:/newsletter-subscribe/",
+      "kind": "page-type",
+      "introducedAt": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69",
+      "cls": "NewsletterSubscribePage",
+      "patterns": [
+        "/newsletter-subscribe/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69"
+      }
+    },
+    {
+      "id": "type:/category/*",
+      "kind": "page-type",
+      "introducedAt": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69",
+      "cls": "CategoryPage",
+      "patterns": [
+        "/category/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69"
+      }
+    },
+    {
+      "id": "type:/renewal-analytics-for-existing-business/",
+      "kind": "page-type",
+      "introducedAt": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69",
+      "cls": "RenewalAnalyticsForExistingPage",
+      "patterns": [
+        "/renewal-analytics-for-existing-business/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69"
+      }
+    },
+    {
+      "id": "type:/blog-move-beyond-static-workers-comp-reporting/",
+      "kind": "page-type",
+      "introducedAt": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69",
+      "cls": "BlogMoveBeyondStaticPage",
+      "patterns": [
+        "/blog-move-beyond-static-workers-comp-reporting/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69"
+      }
+    },
+    {
+      "id": "type:/blog-pc-insurance-has-hit-an-inflection-point/",
+      "kind": "page-type",
+      "introducedAt": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69",
+      "cls": "BlogPcInsuranceHasPage",
+      "patterns": [
+        "/blog-pc-insurance-has-hit-an-inflection-point/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "b3e7f0411b75a5587faaa11cd5d7ce5682432505d3ccc0b36ee0981cf73c9a69"
+      }
+    }
+  ]
+}

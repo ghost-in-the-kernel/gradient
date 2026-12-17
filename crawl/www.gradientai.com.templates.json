@@ -1,0 +1,1822 @@
+{
+  "tool": "suite-builder",
+  "kind": "templates",
+  "version": 2,
+  "startUrl": "https://www.gradientai.com/",
+  "origin": "https://www.gradientai.com",
+  "pagesRead": 59,
+  "menu": [
+    {
+      "to": "https://www.gradientai.com/solutions/",
+      "href": "https://www.gradientai.com/solutions/",
+      "text": "What we do",
+      "region": "footer",
+      "seenOn": "https://www.gradientai.com/",
+      "template": "solutions"
+    },
+    {
+      "to": "https://www.gradientai.com/how-it-works/",
+      "href": "https://www.gradientai.com/how-it-works/",
+      "text": "How it works",
+      "region": "footer",
+      "seenOn": "https://www.gradientai.com/",
+      "template": "item"
+    },
+    {
+      "to": "https://www.gradientai.com/health/",
+      "href": "https://www.gradientai.com/health/",
+      "text": "Health",
+      "region": "footer",
+      "seenOn": "https://www.gradientai.com/",
+      "template": "health"
+    },
+    {
+      "to": "https://www.gradientai.com/property-casualty/",
+      "href": "https://www.gradientai.com/property-casualty/",
+      "text": "Property & casualty",
+      "region": "footer",
+      "seenOn": "https://www.gradientai.com/",
+      "template": "property-casualty"
+    },
+    {
+      "to": "https://www.gradientai.com/who-we-are/",
+      "href": "https://www.gradientai.com/who-we-are/",
+      "text": "Who we are",
+      "region": "footer",
+      "seenOn": "https://www.gradientai.com/",
+      "template": "item"
+    },
+    {
+      "to": "https://www.gradientai.com/leadership-team/",
+      "href": "https://www.gradientai.com/leadership-team/",
+      "text": "Leadership team",
+      "region": "footer",
+      "seenOn": "https://www.gradientai.com/",
+      "template": "leadership-team-list"
+    },
+    {
+      "to": "https://www.gradientai.com/careers/",
+      "href": "https://www.gradientai.com/careers/",
+      "text": "Careers",
+      "region": "footer",
+      "seenOn": "https://www.gradientai.com/",
+      "template": "item"
+    },
+    {
+      "to": "https://www.gradientai.com/resources/",
+      "href": "https://www.gradientai.com/resources/",
+      "text": "Resources",
+      "region": "header",
+      "seenOn": "https://www.gradientai.com/",
+      "template": "resources"
+    },
+    {
+      "to": "https://www.gradientai.com/news/",
+      "href": "https://www.gradientai.com/news/",
+      "text": "News",
+      "region": "header",
+      "seenOn": "https://www.gradientai.com/",
+      "template": "item"
+    },
+    {
+      "to": "https://www.gradientai.com/events/",
+      "href": "https://www.gradientai.com/events/",
+      "text": "Events",
+      "region": "header",
+      "seenOn": "https://www.gradientai.com/",
+      "template": "item"
+    },
+    {
+      "to": "https://www.gradientai.com/contact/",
+      "href": "https://www.gradientai.com/contact/",
+      "text": "Contact us",
+      "region": "header",
+      "seenOn": "https://www.gradientai.com/",
+      "template": "contact"
+    },
+    {
+      "to": "https://www.gradientai.com/search/",
+      "href": "https://www.gradientai.com/search/",
+      "text": "Search",
+      "hidden": true,
+      "region": "header",
+      "seenOn": "https://www.gradientai.com/",
+      "template": "item"
+    },
+    {
+      "to": "https://www.gradientai.com/newsletter-subscribe/",
+      "href": "https://www.gradientai.com/newsletter-subscribe/",
+      "text": "Subscribe now",
+      "seenOn": "https://www.gradientai.com/",
+      "template": "newsletter-subscribe"
+    },
+    {
+      "to": "https://www.gradientai.com/resources/?e-filter-668c7cf-category=group-health-blog",
+      "href": "https://www.gradientai.com/resources/?e-filter-668c7cf-category=group-health-blog",
+      "text": "Blog: group health",
+      "region": "footer",
+      "seenOn": "https://www.gradientai.com/",
+      "template": null
+    },
+    {
+      "to": "https://www.gradientai.com/resources/?e-filter-668c7cf-category=pc-blog",
+      "href": "https://www.gradientai.com/resources/?e-filter-668c7cf-category=pc-blog",
+      "text": "Blog: property & casualty",
+      "region": "footer",
+      "seenOn": "https://www.gradientai.com/",
+      "unread": true,
+      "template": null
+    },
+    {
+      "to": "https://www.gradientai.com/resources/?e-filter-668c7cf-category=case-studies",
+      "href": "https://www.gradientai.com/resources/?e-filter-668c7cf-category=case-studies",
+      "text": "Case studies",
+      "region": "footer",
+      "seenOn": "https://www.gradientai.com/",
+      "unread": true,
+      "template": null
+    },
+    {
+      "to": "https://www.gradientai.com/resources/?e-filter-668c7cf-category=podcasts-and-videos",
+      "href": "https://www.gradientai.com/resources/?e-filter-668c7cf-category=podcasts-and-videos",
+      "text": "Podcasts",
+      "region": "footer",
+      "seenOn": "https://www.gradientai.com/",
+      "unread": true,
+      "template": null
+    },
+    {
+      "to": "https://www.gradientai.com/resources/?e-filter-668c7cf-category=solutions-guides",
+      "href": "https://www.gradientai.com/resources/?e-filter-668c7cf-category=solutions-guides",
+      "text": "Solutions guides",
+      "region": "footer",
+      "seenOn": "https://www.gradientai.com/",
+      "unread": true,
+      "template": null
+    },
+    {
+      "to": "https://www.gradientai.com/resources/?e-filter-668c7cf-category=webinars",
+      "href": "https://www.gradientai.com/resources/?e-filter-668c7cf-category=webinars",
+      "text": "Webinars",
+      "region": "footer",
+      "seenOn": "https://www.gradientai.com/",
+      "unread": true,
+      "template": null
+    },
+    {
+      "to": "https://www.gradientai.com/resources/?e-filter-668c7cf-category=white-paper",
+      "href": "https://www.gradientai.com/resources/?e-filter-668c7cf-category=white-paper",
+      "text": "White papers",
+      "region": "footer",
+      "seenOn": "https://www.gradientai.com/",
+      "unread": true,
+      "template": null
+    },
+    {
+      "to": "https://www.gradientai.com/terms-of-use/",
+      "href": "https://www.gradientai.com/terms-of-use/",
+      "text": "Terms of Use",
+      "region": "footer",
+      "seenOn": "https://www.gradientai.com/",
+      "template": "terms-of-use"
+    },
+    {
+      "to": "https://www.gradientai.com/privacy-policy/",
+      "href": "https://www.gradientai.com/privacy-policy/",
+      "text": "Privacy Policy",
+      "region": "footer",
+      "seenOn": "https://www.gradientai.com/",
+      "template": "privacy-policy"
+    },
+    {
+      "to": "https://www.gradientai.com/legal-terms/",
+      "href": "https://www.gradientai.com/legal-terms/",
+      "text": "Legal Terms",
+      "region": "footer",
+      "seenOn": "https://www.gradientai.com/",
+      "template": "legal-terms"
+    },
+    {
+      "to": "https://www.gradientai.com/",
+      "href": "https://www.gradientai.com",
+      "text": "Gradient AI",
+      "region": "header",
+      "seenOn": "https://www.gradientai.com/legal-terms/",
+      "template": "home"
+    }
+  ],
+  "templates": [
+    {
+      "id": "home",
+      "name": "HomePage",
+      "urlPatterns": [
+        "/"
+      ],
+      "pages": [
+        "https://www.gradientai.com/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "AI-Powered Intelligence for Insurance | Gradient AI",
+      "sharedHeadings": [
+        "Take risk analytics to a whole new level",
+        "A more intelligent risk management platform",
+        "Unrivaled AI-powered insights",
+        "Industry-leading match rates",
+        "Robust dataset",
+        "The decision-intelligence partner that brings experience into practice",
+        "Let’s talk about your business",
+        "Insights that go a step beyond"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "post",
+          "count": 1,
+          "example": {
+            "from": "https://www.gradientai.com/",
+            "to": "https://www.gradientai.com/gradient-ai-overview-guide/",
+            "href": "https://www.gradientai.com/gradient-ai-overview-guide/",
+            "text": ""
+          }
+        }
+      ],
+      "why": {
+        "rule": "start-page",
+        "says": "the start page: always a page type of its own, since every test starts there"
+      }
+    },
+    {
+      "id": "legal-terms",
+      "name": "LegalTermsPage",
+      "urlPatterns": [
+        "/legal-terms/"
+      ],
+      "pages": [
+        "https://www.gradientai.com/legal-terms/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Legal Terms - Gradient AI",
+      "sharedHeadings": [
+        "Legal Terms"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /leadership-team/scott-gorlin/, shares 80% of its layout and 33% of its headings)"
+      }
+    },
+    {
+      "id": "item",
+      "name": "ItemPage",
+      "urlPatterns": [
+        "/*"
+      ],
+      "pages": [
+        "https://www.gradientai.com/news/",
+        "https://www.gradientai.com/how-it-works/",
+        "https://www.gradientai.com/who-we-are/",
+        "https://www.gradientai.com/careers/",
+        "https://www.gradientai.com/events/",
+        "https://www.gradientai.com/search/"
+      ],
+      "repeated": true,
+      "knownUrls": 6,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Let’s talk about your business",
+        "Insights that go a step beyond"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "post",
+          "count": 12,
+          "example": {
+            "from": "https://www.gradientai.com/news/",
+            "to": "https://www.gradientai.com/press-gradient-ai-launches-solo-underwriting-platform/",
+            "href": "https://www.gradientai.com/press-gradient-ai-launches-solo-underwriting-platform/",
+            "text": "Gradient AI Introduces SOLO™ Platform for Individual, Medicare Supplement and M…"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "expander",
+          "words": [
+            "Filter"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='Filter']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.gradientai.com/news/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "News"
+          ],
+          "region": "main",
+          "form": "search",
+          "xpath": "//details[summary/span[normalize-space()='Filter']]//button[normalize-space()='News']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.gradientai.com/news/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Press releases"
+          ],
+          "region": "main",
+          "form": "search",
+          "xpath": "//details[summary/span[normalize-space()='Filter']]//button[normalize-space()='Press releases']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.gradientai.com/news/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "All topics"
+          ],
+          "region": "main",
+          "form": "search",
+          "xpath": "//details[summary/span[normalize-space()='Filter']]//button[normalize-space()='All topics']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.gradientai.com/news/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "More"
+          ],
+          "region": "main",
+          "xpath": "//a[normalize-space()='More']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.gradientai.com/news/"
+        },
+        {
+          "kind": "search field",
+          "words": [
+            "Search",
+            "Search all of Gradient AI",
+            "s"
+          ],
+          "region": "main",
+          "form": "search",
+          "xpath": "//input[@name='s']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.gradientai.com/search/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Search"
+          ],
+          "region": "main",
+          "form": "search",
+          "xpath": "//button[@aria-label='Search']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.gradientai.com/search/"
+        }
+      ],
+      "why": {
+        "rule": "family-by-evidence",
+        "says": "its 6 pages read look alike (layout 79% the same, headings 23%), and every page says it is one kind (declared:blogposting); joined by: the layouts agree, with some headings shared (11 comparisons); the headings agree, with some layout shared (1 comparison); 3 comparisons held by no rule",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 11
+          },
+          {
+            "rule": "headings-agree",
+            "pairs": 1
+          }
+        ],
+        "apart": 3
+      }
+    },
+    {
+      "id": "solutions",
+      "name": "SolutionsPage",
+      "urlPatterns": [
+        "/solutions/"
+      ],
+      "pages": [
+        "https://www.gradientai.com/solutions/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "AI Solutions for the Insurance Industry | Gradient AI",
+      "sharedHeadings": [
+        "A collaborative partner to keep your business one step ahead",
+        "The power to make smarter insurance decisions",
+        "Underwriting benefits",
+        "Claim benefits",
+        "Portfolio benefits",
+        "What an advantage beyond the numbers means for you",
+        "Health solutions",
+        "Property & casualty solutions",
+        "Let’s talk about your business",
+        "Insights that go a step beyond"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "post",
+          "count": 1,
+          "example": {
+            "from": "https://www.gradientai.com/solutions/",
+            "to": "https://www.gradientai.com/white-paper-ai-brings-effectiveness-efficiency-to-the-underwriting-process/",
+            "href": "https://www.gradientai.com/white-paper-ai-brings-effectiveness-efficiency-to-the-underwriting-process/",
+            "text": "Decision Intelligence Brings Effectiveness and Efficiency to the Underwriting P…",
+            "covered": true
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /who-we-are/, shares 90% of its layout and 13% of its headings)"
+      }
+    },
+    {
+      "id": "health",
+      "name": "HealthPage",
+      "urlPatterns": [
+        "/health/"
+      ],
+      "pages": [
+        "https://www.gradientai.com/health/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Group Health Insurance Solutions | Gradient AI",
+      "sharedHeadings": [
+        "A comprehensive suite for group and individual health underwriting",
+        "Group health",
+        "Individual, Medicare Supplement and Micro Group",
+        "Make better underwriting and population management decisions",
+        "Underwriting and stop-loss optimization",
+        "Population risk management",
+        "Individual, Medicare Supplement and Micro Group underwriting",
+        "Key benefits of our health underwriting solutions",
+        "Price policies more accurately",
+        "Decrease quote turnaround time",
+        "Enable straight-through processing",
+        "Benefit from predictive insight rooted in industry-scale data",
+        "Why traditional underwriting methods fall short",
+        "SAIL™ Solution for Group Health Underwriting",
+        "Featured Solutions Guide",
+        "SOLO™ for Individual, Medicare Supplement and Micro Group Underwriting",
+        "Let’s talk about your business",
+        "Insights that go a step beyond"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "post",
+          "count": 2,
+          "example": {
+            "from": "https://www.gradientai.com/health/",
+            "to": "https://www.gradientai.com/sail-solution-group-health-underwriting/",
+            "href": "https://www.gradientai.com/sail-solution-group-health-underwriting/",
+            "text": "SAIL™ for New Business"
+          }
+        },
+        {
+          "template": "post2",
+          "count": 2,
+          "example": {
+            "from": "https://www.gradientai.com/health/",
+            "to": "https://www.gradientai.com/sentinel-lab-data-group-health-underwriting/",
+            "href": "https://www.gradientai.com/sentinel-lab-data-group-health-underwriting/",
+            "text": "Sentinel lab data add-on for SAIL™"
+          }
+        },
+        {
+          "template": "renewal-analytics-for-existing",
+          "count": 1,
+          "example": {
+            "from": "https://www.gradientai.com/health/",
+            "to": "https://www.gradientai.com/renewal-analytics-for-existing-business/",
+            "href": "https://www.gradientai.com/renewal-analytics-for-existing-business/",
+            "text": "Renewal Analytics Solution for Existing Business"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /property-casualty/, shares 93% of its layout and 7% of its headings)"
+      }
+    },
+    {
+      "id": "property-casualty",
+      "name": "PropertyCasualtyPage",
+      "urlPatterns": [
+        "/property-casualty/"
+      ],
+      "pages": [
+        "https://www.gradientai.com/property-casualty/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Property & Casualty and Workers’ Comp Solutions | Gradient AI",
+      "sharedHeadings": [
+        "Optimize underwriting decisions and avoid escalating claims",
+        "Results we’ve achieved for our clients",
+        "Key benefits of our P&C solutions",
+        "Today’s biggest challenge? A lack of early visibility.",
+        "Empowering your teams to succeed",
+        "Faster, smarter, more profitable decisions – from quote to claim",
+        "Underwriting and Risk Selection",
+        "Claims Management",
+        "Portfolio Management",
+        "Let’s talk about your business",
+        "Insights that go a step beyond"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "post",
+          "count": 1,
+          "example": {
+            "from": "https://www.gradientai.com/property-casualty/",
+            "to": "https://www.gradientai.com/workers-comp-carrier-smarter-claims-stronger-underwriting/",
+            "href": "https://www.gradientai.com/workers-comp-carrier-smarter-claims-stronger-underwriting/",
+            "text": ""
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /how-it-works/, shares 89% of its layout and 13% of its headings)"
+      }
+    },
+    {
+      "id": "leadership-team-list",
+      "name": "LeadershipTeamListPage",
+      "urlPatterns": [
+        "/leadership-team/"
+      ],
+      "pages": [
+        "https://www.gradientai.com/leadership-team/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Our Leadership Team | Gradient AI",
+      "sharedHeadings": [
+        "Industry innovators committed to your success",
+        "Data First, AI Second: Stan Smith, Founder & CEO of Gradient AI"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "leadership-team",
+          "count": 3,
+          "example": {
+            "from": "https://www.gradientai.com/leadership-team/",
+            "to": "https://www.gradientai.com/leadership-team/heeren-pathak/",
+            "href": "https://www.gradientai.com/leadership-team/heeren-pathak/",
+            "text": "Heeren Pathak"
+          }
+        },
+        {
+          "template": "post",
+          "count": 1,
+          "example": {
+            "from": "https://www.gradientai.com/leadership-team/",
+            "to": "https://www.gradientai.com/podcast-data-first-ai-second/",
+            "href": "https://www.gradientai.com/podcast-data-first-ai-second/",
+            "text": "Data First, AI Second: Stan Smith, Founder & CEO of Gradient AI PODCAST"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /how-it-works/, shares 83% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "resources",
+      "name": "ResourcesPage",
+      "urlPatterns": [
+        "/resources/"
+      ],
+      "pages": [
+        "https://www.gradientai.com/resources/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Resources | Insurance Solutions | Gradient AI",
+      "sharedHeadings": [
+        "Delve deeper into our decision intelligence for insurers",
+        "Gradient AI delivers measurable results to our customers",
+        "SOLO™: Verified risk and a clear decision, from a single submission",
+        "Renewal Analytics: price every renewal with conviction, not hindsight",
+        "Group Summary PDF",
+        "Integrated Risk",
+        "Group Termination Model",
+        "Sentinel: Lab-driven insight for group health underwriting",
+        "Let’s talk about your business",
+        "Insights that go a step beyond"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "post2",
+          "count": 5,
+          "example": {
+            "from": "https://www.gradientai.com/resources/",
+            "to": "https://www.gradientai.com/solo-health-underwriting/",
+            "href": "https://www.gradientai.com/solo-health-underwriting/",
+            "text": "SOLO™: Verified risk and a clear decision, from a single submission"
+          }
+        },
+        {
+          "template": "post",
+          "count": 1,
+          "example": {
+            "from": "https://www.gradientai.com/resources/",
+            "to": "https://www.gradientai.com/gradient-ai-overview-guide/",
+            "href": "https://www.gradientai.com/gradient-ai-overview-guide/",
+            "text": "Gradient AI: The decision-intelligence partner that brings experience into prac…"
+          }
+        },
+        {
+          "template": "renewal-analytics-for-existing",
+          "count": 1,
+          "example": {
+            "from": "https://www.gradientai.com/resources/",
+            "to": "https://www.gradientai.com/renewal-analytics-for-existing-business/",
+            "href": "https://www.gradientai.com/renewal-analytics-for-existing-business/",
+            "text": "Renewal Analytics: price every renewal with conviction, not hindsight"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "expander",
+          "words": [
+            "Filter"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='Filter']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.gradientai.com/resources/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Blog: group health"
+          ],
+          "region": "main",
+          "form": "search",
+          "xpath": "//details[summary/span[normalize-space()='Filter']]//button[normalize-space()='Blog: group health']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.gradientai.com/resources/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Blog: property & casualty"
+          ],
+          "region": "main",
+          "form": "search",
+          "xpath": "//details[summary/span[normalize-space()='Filter']]//button[normalize-space()='Blog: property & casualty']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.gradientai.com/resources/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Case studies"
+          ],
+          "region": "main",
+          "form": "search",
+          "xpath": "//details[summary/span[normalize-space()='Filter']]//button[normalize-space()='Case studies']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.gradientai.com/resources/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Podcasts and videos"
+          ],
+          "region": "main",
+          "form": "search",
+          "xpath": "//details[summary/span[normalize-space()='Filter']]//button[normalize-space()='Podcasts and videos']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.gradientai.com/resources/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Solutions guides"
+          ],
+          "region": "main",
+          "form": "search",
+          "xpath": "//details[summary/span[normalize-space()='Filter']]//button[normalize-space()='Solutions guides']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.gradientai.com/resources/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Webinars"
+          ],
+          "region": "main",
+          "form": "search",
+          "xpath": "//details[summary/span[normalize-space()='Filter']]//button[normalize-space()='Webinars']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.gradientai.com/resources/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "White papers"
+          ],
+          "region": "main",
+          "form": "search",
+          "xpath": "//details[summary/span[normalize-space()='Filter']]//button[normalize-space()='White papers']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.gradientai.com/resources/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "All topics"
+          ],
+          "region": "main",
+          "form": "search",
+          "xpath": "//details[summary/span[normalize-space()='Filter']]//button[normalize-space()='All topics']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.gradientai.com/resources/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "More"
+          ],
+          "region": "main",
+          "xpath": "//a[normalize-space()='More']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.gradientai.com/resources/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /news/, shares 95% of its layout and 14% of its headings)"
+      }
+    },
+    {
+      "id": "contact",
+      "name": "ContactPage",
+      "urlPatterns": [
+        "/contact/"
+      ],
+      "pages": [
+        "https://www.gradientai.com/contact/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Contact Us | Gradient AI",
+      "sharedHeadings": [
+        "Contact us",
+        "First name*",
+        "Last name*",
+        "Phone number",
+        "Email*",
+        "Area of interest:*",
+        "What would you like to do?",
+        "Message"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "text field",
+          "words": [
+            "First name*",
+            "0-1/firstname"
+          ],
+          "region": "main",
+          "form": "HubSpot Form",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@name='0-1/firstname']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.gradientai.com/contact/"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Last name*",
+            "0-1/lastname"
+          ],
+          "region": "main",
+          "form": "HubSpot Form",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@name='0-1/lastname']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.gradientai.com/contact/"
+        },
+        {
+          "kind": "tel field",
+          "words": [
+            "Phone number"
+          ],
+          "region": "main",
+          "form": "HubSpot Form",
+          "filled": true,
+          "value": "+1",
+          "noValidate": true,
+          "xpath": "//input[@id=//label[normalize-space()='Phone number']/@for]",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.gradientai.com/contact/"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email*",
+            "0-1/email"
+          ],
+          "region": "main",
+          "form": "HubSpot Form",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@name='0-1/email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.gradientai.com/contact/"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Area of interest:*",
+            "Please select"
+          ],
+          "region": "main",
+          "form": "HubSpot Form",
+          "required": true,
+          "noValidate": true,
+          "readOnly": true,
+          "xpath": "//input[@placeholder='Please select']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.gradientai.com/contact/"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "What would you like to do?"
+          ],
+          "region": "main",
+          "form": "HubSpot Form",
+          "noValidate": true,
+          "readOnly": true,
+          "xpath": "//input[@id=//label[normalize-space()='What would you like to do?']/@for]",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.gradientai.com/contact/"
+        },
+        {
+          "kind": "text area",
+          "words": [
+            "Message",
+            "Please include dates and times that you are available.",
+            "0-1/message"
+          ],
+          "region": "main",
+          "form": "HubSpot Form",
+          "noValidate": true,
+          "xpath": "//textarea[@name='0-1/message']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.gradientai.com/contact/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Submit"
+          ],
+          "region": "main",
+          "form": "HubSpot Form",
+          "noValidate": true,
+          "xpath": "//button[normalize-space()='Submit']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.gradientai.com/contact/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /newsletter-subscribe/, shares 95% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "terms-of-use",
+      "name": "TermsOfUsePage",
+      "urlPatterns": [
+        "/terms-of-use/"
+      ],
+      "pages": [
+        "https://www.gradientai.com/terms-of-use/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Terms of Use - Gradient AI",
+      "sharedHeadings": [
+        "Website Terms of Use"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /legal-terms/, shares 99% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "privacy-policy",
+      "name": "PrivacyPolicyPage",
+      "urlPatterns": [
+        "/privacy-policy/"
+      ],
+      "pages": [
+        "https://www.gradientai.com/privacy-policy/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Privacy Policy - Gradient AI",
+      "sharedHeadings": [
+        "Gradient AI Privacy Policy",
+        "Collection and Use of Personal Information",
+        "Security of your Personal Information",
+        "Data Protection Officer",
+        "Choice of Future Communications",
+        "Cookies and Tracking",
+        "Links to Third Party Websites",
+        "Code of Ethics",
+        "Changes to this Privacy Policy",
+        "Contact and Enforcement Information"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /legal-terms/, shares 99% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "leadership-team",
+      "name": "LeadershipTeamPage",
+      "urlPatterns": [
+        "/leadership-team/*"
+      ],
+      "pages": [
+        "https://www.gradientai.com/leadership-team/scott-gorlin/",
+        "https://www.gradientai.com/leadership-team/wat-tyler/",
+        "https://www.gradientai.com/leadership-team/heeren-pathak/"
+      ],
+      "repeated": true,
+      "knownUrls": 10,
+      "titlePattern": "{name} - Gradient AI",
+      "sharedHeadings": [
+        "Let’s talk about your business",
+        "Insights that go a step beyond"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 3 pages read look alike (layout 97% the same, headings 100%) and share the address pattern /leadership-team/*; joined by: the headings agree, with some layout shared (3 comparisons)",
+        "joinedBy": [
+          {
+            "rule": "headings-agree",
+            "pairs": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "post",
+      "name": "PostPage",
+      "urlPatterns": [
+        "/*"
+      ],
+      "pages": [
+        "https://www.gradientai.com/press-gradient-ai-panel-elevate-work-comp-conference/",
+        "https://www.gradientai.com/podcast-data-first-ai-second/",
+        "https://www.gradientai.com/press-gradient-ai-launches-sentinel-group-health-solution/",
+        "https://www.gradientai.com/risk-management-life-cycle-solution-for-carriers/",
+        "https://www.gradientai.com/press-gradient-ai-brand-refresh-intelligence-solutions/",
+        "https://www.gradientai.com/blog-5-questions-with-marc-jeffreys-general-manager-health/",
+        "https://www.gradientai.com/news-group-health-underwriters-must-govern-ai-assisted-decisions/",
+        "https://www.gradientai.com/ai-solutions-overview/",
+        "https://www.gradientai.com/6-change-management-steps-for-successful-adoption-of-new-tech-ai-in-insurance/",
+        "https://www.gradientai.com/blog-5-use-cases-for-an-integrated-ai-strategy-for-group-health-carriers/",
+        "https://www.gradientai.com/gradient-ai-overview-guide/",
+        "https://www.gradientai.com/news-what-to-expect-from-ai-in-group-health-insurance/",
+        "https://www.gradientai.com/press-gradient-ai-partners-with-connexure-to-streamline-risk-management-workflows/",
+        "https://www.gradientai.com/press-gradient-ai-delivers-major-renewal-analytics-upgrade/",
+        "https://www.gradientai.com/press-gradient-ai-guidewire-connections-2026-claimvoyant/",
+        "https://www.gradientai.com/5-questions-with-courtney-yablecki-client-executive-specialist-blog/",
+        "https://www.gradientai.com/workers-comp-carrier-smarter-claims-stronger-underwriting/",
+        "https://www.gradientai.com/group-health-blog-whats-next-for-ai-in-insurance-6-trends-to-watch-in-2025/",
+        "https://www.gradientai.com/press-gradient-ai-launches-solo-underwriting-platform/",
+        "https://www.gradientai.com/blog-ai-first-look-claims-what-it-knows/",
+        "https://www.gradientai.com/blog-5-questions-with-brook-rosenbaum-general-manager-pc/",
+        "https://www.gradientai.com/sail-solution-group-health-underwriting/",
+        "https://www.gradientai.com/blog-ai-human-adjuster/",
+        "https://www.gradientai.com/video-kim-wiswell-wci/",
+        "https://www.gradientai.com/white-paper-ai-brings-effectiveness-efficiency-to-the-underwriting-process/",
+        "https://www.gradientai.com/blog-what-claims-teams-dont-know-is-costing-them/",
+        "https://www.gradientai.com/podcast-generative-ai-and-the-future-of-insurance/",
+        "https://www.gradientai.com/press-gradient-ai-workers-comp-insurance-triage-solution/",
+        "https://www.gradientai.com/claimvoyant/"
+      ],
+      "repeated": true,
+      "knownUrls": 29,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Let’s talk about your business",
+        "Insights that go a step beyond"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "post",
+          "count": 13,
+          "example": {
+            "from": "https://www.gradientai.com/blog-5-questions-with-marc-jeffreys-general-manager-health/",
+            "to": "https://www.gradientai.com/press-gradient-ai-partners-with-connexure-to-streamline-risk-management-workflows/",
+            "href": "https://www.gradientai.com/press-gradient-ai-partners-with-connexure-to-streamline-risk-management-workflows/",
+            "text": "Previous"
+          }
+        },
+        {
+          "template": "category",
+          "count": 7,
+          "example": {
+            "from": "https://www.gradientai.com/blog-5-questions-with-marc-jeffreys-general-manager-health/",
+            "to": "https://www.gradientai.com/category/gai/",
+            "href": "https://www.gradientai.com/category/gai/",
+            "text": "GAI Team"
+          }
+        },
+        {
+          "template": "post2",
+          "count": 1,
+          "example": {
+            "from": "https://www.gradientai.com/press-gradient-ai-launches-solo-underwriting-platform/",
+            "to": "https://www.gradientai.com/solo-health-underwriting/",
+            "href": "https://www.gradientai.com/solo-health-underwriting/",
+            "text": "SOLO platform"
+          }
+        }
+      ],
+      "why": {
+        "rule": "family-by-evidence",
+        "says": "its 29 pages read look alike (layout 87% the same, headings 46%), and every page says it is one kind (single:post); joined by: the layouts agree, with some headings shared (265 comparisons); the headings agree, with some layout shared (126 comparisons); 15 comparisons held by no rule",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 265
+          },
+          {
+            "rule": "headings-agree",
+            "pairs": 126
+          }
+        ],
+        "apart": 15
+      }
+    },
+    {
+      "id": "post2",
+      "name": "Post2Page",
+      "urlPatterns": [
+        "/*"
+      ],
+      "pages": [
+        "https://www.gradientai.com/group-summary-pdf/",
+        "https://www.gradientai.com/sentinel-lab-data-group-health-underwriting/",
+        "https://www.gradientai.com/solo-health-underwriting/",
+        "https://www.gradientai.com/integrated-risk/",
+        "https://www.gradientai.com/group-termination-model/"
+      ],
+      "repeated": true,
+      "knownUrls": 5,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Frequently asked questions",
+        "How do I get started?",
+        "Let’s talk about your business",
+        "Insights that go a step beyond"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "renewal-analytics-for-existing",
+          "count": 3,
+          "example": {
+            "from": "https://www.gradientai.com/group-summary-pdf/",
+            "to": "https://www.gradientai.com/renewal-analytics-for-existing-business/",
+            "href": "https://www.gradientai.com/renewal-analytics-for-existing-business/",
+            "text": "Renewal Analytics"
+          }
+        }
+      ],
+      "why": {
+        "rule": "family-by-evidence",
+        "says": "its 5 pages read look alike (layout 99% the same, headings 20%), and every page says it is one kind (single:post); joined by: the layouts agree, with some headings shared (7 comparisons); 3 comparisons held by no rule",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 7
+          }
+        ],
+        "apart": 3
+      }
+    },
+    {
+      "id": "newsletter-subscribe",
+      "name": "NewsletterSubscribePage",
+      "urlPatterns": [
+        "/newsletter-subscribe/"
+      ],
+      "pages": [
+        "https://www.gradientai.com/newsletter-subscribe/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Subscribe now to receive the Gradient AI newsletter",
+      "sharedHeadings": [
+        "Sign up now to receive the Gradient AI newsletter"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /contact/, shares 95% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "category",
+      "name": "CategoryPage",
+      "urlPatterns": [
+        "/category/*"
+      ],
+      "pages": [
+        "https://www.gradientai.com/category/gai/",
+        "https://www.gradientai.com/category/pc-blog/"
+      ],
+      "repeated": true,
+      "knownUrls": 3,
+      "titlePattern": null,
+      "sharedHeadings": [],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "post",
+          "count": 5,
+          "example": {
+            "from": "https://www.gradientai.com/category/gai/",
+            "to": "https://www.gradientai.com/blog-5-questions-with-marc-jeffreys-general-manager-health/",
+            "href": "https://www.gradientai.com/blog-5-questions-with-marc-jeffreys-general-manager-health/",
+            "text": "Marc Jeffreys"
+          }
+        },
+        {
+          "template": "blog-move-beyond-static",
+          "count": 1,
+          "example": {
+            "from": "https://www.gradientai.com/category/pc-blog/",
+            "to": "https://www.gradientai.com/blog-move-beyond-static-workers-comp-reporting/",
+            "href": "https://www.gradientai.com/blog-move-beyond-static-workers-comp-reporting/",
+            "text": "Blog"
+          }
+        },
+        {
+          "template": "blog-pc-insurance-has",
+          "count": 1,
+          "example": {
+            "from": "https://www.gradientai.com/category/pc-blog/",
+            "to": "https://www.gradientai.com/blog-pc-insurance-has-hit-an-inflection-point/",
+            "href": "https://www.gradientai.com/blog-pc-insurance-has-hit-an-inflection-point/",
+            "text": "Blog"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "More"
+          ],
+          "region": "main",
+          "xpath": "//a[normalize-space()='More']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.gradientai.com/category/pc-blog/"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 2 pages read look alike (layout 87% the same, headings 0% alike once each page's own name is set aside; none is on every page) and share the address pattern /category/*; joined by: a listing: nearly the same layout, in one folder pattern (1 comparison)",
+        "joinedBy": [
+          {
+            "rule": "listing-folder",
+            "pairs": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "renewal-analytics-for-existing",
+      "name": "RenewalAnalyticsForExistingPage",
+      "urlPatterns": [
+        "/renewal-analytics-for-existing-business/"
+      ],
+      "pages": [
+        "https://www.gradientai.com/renewal-analytics-for-existing-business/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Renewal Analytics Solutions Guide | Gradient AI",
+      "sharedHeadings": [
+        "Renewal Analytics: price every renewal with conviction, not hindsight",
+        "One platform, four steps",
+        "Three key new add-ons",
+        "Integrated Risk",
+        "Group Termination Model",
+        "Group Summary PDF",
+        "Built for every role on the renewal team",
+        "Better together with SAIL™",
+        "Get started",
+        "Frequently asked questions",
+        "What is Renewal Analytics?",
+        "What data do I need to provide?",
+        "How far ahead does Renewal Analytics predict risk?",
+        "Do I need all three add-ons?",
+        "How does Integrated Risk handle members with little claims history?",
+        "Can I share results with employer groups?",
+        "Let’s talk about your business",
+        "Insights that go a step beyond"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "post2",
+          "count": 3,
+          "example": {
+            "from": "https://www.gradientai.com/renewal-analytics-for-existing-business/",
+            "to": "https://www.gradientai.com/integrated-risk/",
+            "href": "https://www.gradientai.com/integrated-risk/",
+            "text": "Learn more about Integrated Risk"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /integrated-risk/, shares 95% of its layout and 10% of its headings)"
+      }
+    },
+    {
+      "id": "blog-move-beyond-static",
+      "name": "BlogMoveBeyondStaticPage",
+      "urlPatterns": [
+        "/blog-move-beyond-static-workers-comp-reporting/"
+      ],
+      "pages": [
+        "https://www.gradientai.com/blog-move-beyond-static-workers-comp-reporting/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Beyond Static Workers’ Comp Reporting Insights",
+      "sharedHeadings": [
+        "Move beyond static workers’ comp reporting",
+        "How AI-Driven Claims Benchmarking Helps Brokers Deliver Deeper Client Insights",
+        "The Limitations of Traditional Claims Analytics",
+        "Why Claims Benchmarking Matters",
+        "AI Is Changing How Claims Performance Is Analyzed",
+        "Supporting Better Outcomes for Clients",
+        "Designed for Broker Workflows",
+        "Moving Beyond Static Reporting",
+        "Traditional Claims Reporting vs AI-Powered Benchmarking",
+        "Traditional Reporting",
+        "AI-Powered Benchmarking",
+        "Let’s talk about your business",
+        "Insights that go a step beyond"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "post",
+          "count": 2,
+          "example": {
+            "from": "https://www.gradientai.com/blog-move-beyond-static-workers-comp-reporting/",
+            "to": "https://www.gradientai.com/video-kim-wiswell-wci/",
+            "href": "https://www.gradientai.com/video-kim-wiswell-wci/",
+            "text": "Previous",
+            "covered": true
+          }
+        },
+        {
+          "template": "category",
+          "count": 1,
+          "example": {
+            "from": "https://www.gradientai.com/blog-move-beyond-static-workers-comp-reporting/",
+            "to": "https://www.gradientai.com/category/pc-blog/",
+            "href": "https://www.gradientai.com/category/pc-blog/",
+            "text": "Blog: property & casualty"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /blog-5-questions-with-brook-rosenbaum-general-manager-pc/, shares 95% of its layout and 6% of its headings)"
+      }
+    },
+    {
+      "id": "blog-pc-insurance-has",
+      "name": "BlogPcInsuranceHasPage",
+      "urlPatterns": [
+        "/blog-pc-insurance-has-hit-an-inflection-point/"
+      ],
+      "pages": [
+        "https://www.gradientai.com/blog-pc-insurance-has-hit-an-inflection-point/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "AI in P&C Insurance: Executing Without Risk",
+      "sharedHeadings": [
+        "AI in P&C insurance has hit an inflection point",
+        "Where Carriers Are on the AI Journey",
+        "AI Adoption is not Equal",
+        "Where AI Is Delivering Real Value",
+        "Claims: The Frontline of Impact",
+        "Underwriting: From Data Overload to Decision Support",
+        "Operations: The Fastest ROI",
+        "What’s Slowing Scale",
+        "Build, Buy, or Partner? It’s All Three",
+        "What Leaders Are Doing Differently",
+        "The Next 12–24 Months Will Separate Leaders",
+        "AI Implementation Roadmap for P&C Insurers",
+        "The Bottom Line",
+        "Explore the benefits of Gradient AI’s P&C or Workers’ Comp Solutions.",
+        "Schedule a Demo →",
+        "Let’s talk about your business",
+        "Insights that go a step beyond"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "category",
+          "count": 1,
+          "example": {
+            "from": "https://www.gradientai.com/blog-pc-insurance-has-hit-an-inflection-point/",
+            "to": "https://www.gradientai.com/category/pc-blog/",
+            "href": "https://www.gradientai.com/category/pc-blog/",
+            "text": "Blog: property & casualty"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /group-health-blog-whats-next-for-ai-in-insurance-6-trends-to-watch-in-2025/, shares 93% of its layout and 13% of its headings)"
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://www.gradientai.com/group-health/",
+      "reason": "duplicate of https://www.gradientai.com/health/"
+    },
+    {
+      "url": "https://www.gradientai.com/hereen-pathak-bio",
+      "reason": "duplicate of https://www.gradientai.com/leadership-team/heeren-pathak/"
+    },
+    {
+      "url": "https://www.gradientai.com/2024/12/03/",
+      "reason": "duplicate of https://www.gradientai.com/"
+    },
+    {
+      "url": "https://www.gradientai.com/group-health-blog",
+      "reason": "duplicate of https://www.gradientai.com/resources/"
+    },
+    {
+      "url": "https://www.gradientai.com/pc-workers-comp/",
+      "reason": "duplicate of https://www.gradientai.com/property-casualty/"
+    },
+    {
+      "url": "https://www.gradientai.com/ai-underwriting",
+      "reason": "duplicate of https://www.gradientai.com/health/"
+    },
+    {
+      "url": "https://www.gradientai.com/2024/12/09/",
+      "reason": "duplicate of https://www.gradientai.com/"
+    },
+    {
+      "url": "https://www.gradientai.com/2025/11/13/",
+      "reason": "duplicate of https://www.gradientai.com/"
+    },
+    {
+      "url": "https://www.gradientai.com/2026/03/16/",
+      "reason": "duplicate of https://www.gradientai.com/"
+    },
+    {
+      "url": "https://www.gradientai.com/lines-of-business/workers-compensation-claims-solution",
+      "reason": "duplicate of https://www.gradientai.com/"
+    },
+    {
+      "url": "https://www.gradientai.com/lines-of-business/property-casualty-solutions",
+      "reason": "duplicate of https://www.gradientai.com/property-casualty/"
+    },
+    {
+      "url": "https://www.gradientai.com/2026/11/09/",
+      "reason": "duplicate of https://www.gradientai.com/"
+    },
+    {
+      "url": "https://www.gradientai.com/2026/04/22/",
+      "reason": "duplicate of https://www.gradientai.com/"
+    },
+    {
+      "url": "https://www.gradientai.com/2026/10/13/",
+      "reason": "duplicate of https://www.gradientai.com/"
+    }
+  ],
+  "consent": ".cky-btn-accept",
+  "userAgent": "Mozilla/5.0 (compatible; SuiteBuilder/1.0; +https://github.com/Ghost-in-the-Kernel-Labs/Ghost-in-the-Kernel-Labs-suite-builder-docs)",
+  "findings": [
+    {
+      "code": "SITE-07",
+      "severity": "major",
+      "title": "At least 30 links and buttons on 59 pages have nothing for a screen reader to say",
+      "where": [
+        {
+          "url": "https://www.gradientai.com/",
+          "says": "`<a href=\"https://www.linkedin.com/company/gradientai/\">`, on 55 pages: /, /legal-terms/, /news/ and 52 more"
+        },
+        {
+          "url": "https://www.gradientai.com/solutions/",
+          "says": "`<a href=\"https://www.gradientai.com/contact/\">`, on 14 pages: /solutions/, /how-it-works/, /property-casualty/ and 11 more"
+        },
+        {
+          "url": "https://www.gradientai.com/solutions/",
+          "says": "`<a href=\"https://www.gradientai.com/newsletter-subscribe/\">`, on 14 pages: /solutions/, /how-it-works/, /property-casualty/ and 11 more"
+        },
+        {
+          "url": "https://www.gradientai.com/solutions/",
+          "says": "`<a href=\"https://www.gradientai.com/group-health/\">`, on 2 pages: /solutions/, /how-it-works/"
+        },
+        {
+          "url": "https://www.gradientai.com/solutions/",
+          "says": "`<a href=\"https://www.gradientai.com/property-casualty/\">`, on 2 pages: /solutions/, /how-it-works/"
+        },
+        {
+          "url": "https://www.gradientai.com/careers/",
+          "says": "`<a href=\"https://www.gradientai.com/blog-5-questions-with-m…`, on 2 pages: /careers/, /blog-5-use-cases-for-an-integrated-ai-strategy-for-group-health-carriers/"
+        },
+        {
+          "url": "https://www.gradientai.com/careers/",
+          "says": "`<a href=\"https://www.gradientai.com/5-questions-with-courtn…`, on 2 pages: /careers/, /group-health-blog-whats-next-for-ai-in-insurance-6-trends-to-watch-in-2025/"
+        },
+        {
+          "url": "https://www.gradientai.com/group-health-blog-whats-next-for-ai-in-insurance-6-trends-to-watch-in-2025/",
+          "says": "`<a href=\"https://www.gradientai.com/contact\">`, on 2 pages: /group-health-blog-whats-next-for-ai-in-insurance-6-trends-to-watch-in-2025/, /blog-pc-insurance-has-hit-an-inflection-point/"
+        },
+        {
+          "url": "https://www.gradientai.com/",
+          "says": "`<a href=\"https://www.gradientai.com/gradient-ai-overview-gu…`"
+        },
+        {
+          "url": "https://www.gradientai.com/health/",
+          "says": "`<a href=\"https://www.gradientai.com/sail-solution-group-hea…`"
+        },
+        {
+          "url": "https://www.gradientai.com/health/",
+          "says": "`<a href=\"https://www.gradientai.com/wp-content/uploads/2026…`"
+        },
+        {
+          "url": "https://www.gradientai.com/health/",
+          "says": "`<a href=\"https://www.gradientai.com/solo-health-underwritin…`"
+        },
+        {
+          "url": "https://www.gradientai.com/health/",
+          "says": "`<a href=\"https://gradientstage.wpenginepowered.com/contact/…`"
+        },
+        {
+          "url": "https://www.gradientai.com/health/",
+          "says": "`<a href=\"https://gradientstage.wpenginepowered.com/newslett…`"
+        },
+        {
+          "url": "https://www.gradientai.com/property-casualty/",
+          "says": "`<a href=\"https://www.gradientai.com/workers-comp-carrier-sm…`"
+        },
+        {
+          "url": "https://www.gradientai.com/who-we-are/",
+          "says": "`<a href=\"https://www.gradientai.com/ai-solutions-overview/\">`"
+        },
+        {
+          "url": "https://www.gradientai.com/careers/",
+          "says": "`<a href=\"https://www.gradientai.com/heather-burgess-ai-unde…`"
+        },
+        {
+          "url": "https://www.gradientai.com/leadership-team/scott-gorlin/",
+          "says": "`<a href=\"https://www.linkedin.com/in/scott-gorlin-67689b22/…`"
+        },
+        {
+          "url": "https://www.gradientai.com/leadership-team/wat-tyler/",
+          "says": "`<a href=\"https://www.linkedin.com/in/wattyler/\">`"
+        },
+        {
+          "url": "https://www.gradientai.com/leadership-team/heeren-pathak/",
+          "says": "`<a href=\"https://www.linkedin.com/in/heerenpathak/\">`"
+        },
+        {
+          "url": "https://www.gradientai.com/blog-5-use-cases-for-an-integrated-ai-strategy-for-group-health-carriers/",
+          "says": "`<a href=\"https://www.gradientai.com/blog-5-questions-with-b…`"
+        },
+        {
+          "url": "https://www.gradientai.com/group-health-blog-whats-next-for-ai-in-insurance-6-trends-to-watch-in-2025/",
+          "says": "`<a href=\"https://www.gradientai.com/podcast-generative-ai-a…`"
+        },
+        {
+          "url": "https://www.gradientai.com/blog-move-beyond-static-workers-comp-reporting/",
+          "says": "`<a href=\"https://www.gradientai.com/video-kim-wiswell-wci/\">`"
+        },
+        {
+          "url": "https://www.gradientai.com/blog-move-beyond-static-workers-comp-reporting/",
+          "says": "`<a href=\"https://www.gradientai.com/press-gradient-ai-worke…`"
+        },
+        {
+          "url": "https://www.gradientai.com/blog-pc-insurance-has-hit-an-inflection-point/",
+          "says": "`<a href=\"https://www.gradientai.com/blog-managing-workers-c…`"
+        },
+        {
+          "url": "https://www.gradientai.com/blog-pc-insurance-has-hit-an-inflection-point/",
+          "says": "`<a href=\"https://www.gradientai.com/webinar-the-value-of-in…`"
+        },
+        {
+          "url": "https://www.gradientai.com/blog-ai-human-adjuster/",
+          "says": "`<a href=\"https://www.gradientai.com/press-gradient-ai-guide…`"
+        },
+        {
+          "url": "https://www.gradientai.com/blog-ai-human-adjuster/",
+          "says": "`<a href=\"https://www.gradientai.com/speed-vs-judgment-ai-gr…`"
+        },
+        {
+          "url": "https://www.gradientai.com/blog-what-claims-teams-dont-know-is-costing-them/",
+          "says": "`<a href=\"https://www.gradientai.com/white-paper-state-of-ai…`"
+        },
+        {
+          "url": "https://www.gradientai.com/blog-what-claims-teams-dont-know-is-costing-them/",
+          "says": "`<a href=\"https://www.gradientai.com/podcast-data-first-ai-s…`"
+        }
+      ],
+      "listed": [
+        "link or button",
+        "links and buttons"
+      ],
+      "unlisted": "Up to 8 more may not be listed: the crawl notes the first 5 different ones on each page (/careers/ showed 9, 5 listed; /health/ showed 7, 5 listed; /group-health-blog-whats-next-for-ai-in-insurance-6-trends-to-watch-in-2025/ showed 6, 5 listed; and 1 more page).",
+      "repeated": "Each line stands for every one alike on a page: /property-casualty/ has 6 like its 4 listed; /who-we-are/ has 6 like its 4 listed.",
+      "why": "A blind visitor hears only \"link\" or \"button\", with no idea where it goes or what it does. Accessibility audits flag it under WCAG 4.1.2 (Name, Role, Value), the standard that laws such as the ADA and the European Accessibility Act are commonly measured by; an automated read shows a likely barrier, not a legal finding, so a person confirms each one.",
+      "fix": "Give each one words: visible text, an aria-label, or an alt on the image inside it (an icon link to a cart: aria-label=\"Cart\")."
+    },
+    {
+      "code": "SITE-03",
+      "severity": "minor",
+      "listed": [
+        "link",
+        "links"
+      ],
+      "title": "14 of the site's own links redirect before they arrive",
+      "where": [
+        {
+          "url": "https://www.gradientai.com/group-health/",
+          "says": "301 to /health/"
+        },
+        {
+          "url": "https://www.gradientai.com/hereen-pathak-bio",
+          "says": "301 to /leadership-team/heeren-pathak/"
+        },
+        {
+          "url": "https://www.gradientai.com/2024/12/03/",
+          "says": "301 to /"
+        },
+        {
+          "url": "https://www.gradientai.com/group-health-blog",
+          "says": "301 to /resources/"
+        },
+        {
+          "url": "https://www.gradientai.com/pc-workers-comp/",
+          "says": "301 to /property-casualty/"
+        },
+        {
+          "url": "https://www.gradientai.com/ai-underwriting",
+          "says": "301 to /health/"
+        },
+        {
+          "url": "https://www.gradientai.com/2024/12/09/",
+          "says": "301 to /"
+        },
+        {
+          "url": "https://www.gradientai.com/2025/11/13/",
+          "says": "301 to /"
+        },
+        {
+          "url": "https://www.gradientai.com/2026/03/16/",
+          "says": "301 to /"
+        },
+        {
+          "url": "https://www.gradientai.com/lines-of-business/workers-compensation-claims-solution",
+          "says": "301 to /"
+        },
+        {
+          "url": "https://www.gradientai.com/lines-of-business/property-casualty-solutions",
+          "says": "301, 301 to /property-casualty/"
+        },
+        {
+          "url": "https://www.gradientai.com/2026/11/09/",
+          "says": "301 to /"
+        },
+        {
+          "url": "https://www.gradientai.com/2026/04/22/",
+          "says": "301 to /"
+        },
+        {
+          "url": "https://www.gradientai.com/2026/10/13/",
+          "says": "301 to /"
+        }
+      ],
+      "why": "Every click on one of these links costs an extra round trip before the page starts loading, and search engines see one page at two addresses.",
+      "fix": "Link to each page's final address (with or without its trailing slash, as the server serves it)."
+    },
+    {
+      "code": "SITE-17",
+      "severity": "minor",
+      "title": "7 pages have no description for search results",
+      "where": [
+        {
+          "url": "https://www.gradientai.com/legal-terms/",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.gradientai.com/search/",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.gradientai.com/leadership-team/scott-gorlin/",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.gradientai.com/leadership-team/wat-tyler/",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.gradientai.com/leadership-team/heeren-pathak/",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.gradientai.com/category/gai/",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://www.gradientai.com/category/pc-blog/",
+          "says": "no meta description"
+        }
+      ],
+      "why": "Search results show the description under the title; without one, the search engine picks a line of the page, often the menu or a cookie notice.",
+      "fix": "Give each page a <meta name=\"description\"> of a sentence or two saying what it offers."
+    },
+    {
+      "code": "SITE-16",
+      "severity": "minor",
+      "title": "1 link on 59 pages points to a part of the page that is not there",
+      "where": [
+        {
+          "url": "https://www.gradientai.com/",
+          "says": "`<a href=\"#elementor-action%3Aaction%3Dpopup%3Aopen%26settin…`, on every page"
+        }
+      ],
+      "listed": [
+        "link",
+        "links"
+      ],
+      "why": "A visitor clicks and nothing happens: the link names a #part no element on the page has.",
+      "fix": "Give the part it means the id the link names, or point the link at the right one."
+    },
+    {
+      "code": "SITE-18",
+      "severity": "minor",
+      "title": "1 address goes through a chain of redirects",
+      "where": [
+        {
+          "url": "https://www.gradientai.com/property-casualty/",
+          "says": "/lines-of-business/property-casualty-solutions → /pc-workers-comp/ → /property-casualty/ (301, 301)"
+        }
+      ],
+      "why": "Each redirect is another round trip before the page starts to load, and search engines may give up on a long chain.",
+      "fix": "Redirect each old address straight to the final one, and link to the final address.",
+      "listed": [
+        "address",
+        "addresses"
+      ]
+    },
+    {
+      "code": "SITE-24",
+      "severity": "minor",
+      "unconfirmed": true,
+      "listed": [
+        "missing header",
+        "missing headers"
+      ],
+      "title": "4 security headers no page sends: unconfirmed (what every free site checker reports)",
+      "where": [
+        {
+          "url": "https://www.gradientai.com/",
+          "says": "no page of the site sends Strict-Transport-Security (without it, browsers are not told to keep to https)"
+        },
+        {
+          "url": "https://www.gradientai.com/",
+          "says": "no page of the site sends Content-Security-Policy (without it, nothing limits which scripts a page may run)"
+        },
+        {
+          "url": "https://www.gradientai.com/",
+          "says": "no page of the site sends X-Frame-Options or frame-ancestors (without it, another site can frame the page to trick a click)"
+        },
+        {
+          "url": "https://www.gradientai.com/",
+          "says": "no page of the site sends X-Content-Type-Options: nosniff (without it, a browser may guess a file's type from its content)"
+        }
+      ],
+      "why": "Each header closes off one way the site could be misused (a downgrade to http, a script slipped in, the site framed in another to trick a click). A missing one is a weaker defence, not a sign the site has been attacked; security reviews ask for them, and each costs a line of server configuration.",
+      "fix": "Add the missing headers in the web server or the CDN (one setting each), starting with Strict-Transport-Security."
+    },
+    {
+      "code": "SITE-29",
+      "severity": "minor",
+      "unconfirmed": true,
+      "listed": [
+        "address",
+        "addresses"
+      ],
+      "title": "The site publishes no security.txt, the file that tells security researchers whom to contact: unconfirmed (what every free site checker reports)",
+      "where": [
+        {
+          "url": "https://www.gradientai.com/.well-known/security.txt",
+          "says": "answered 404"
+        }
+      ],
+      "why": "Researchers who find a security problem look for /.well-known/security.txt to know whom to tell (RFC 9116); without it they may not report it, or report it publicly.",
+      "fix": "Publish /.well-known/security.txt with a Contact line (an email address or a form) and an Expires line."
+    }
+  ],
+  "siteControls": [
+    {
+      "kind": "button",
+      "words": [
+        "Open Solutions"
+      ],
+      "region": "header",
+      "xpath": "(//button[normalize-space()='Close Solutions Open Solutions'])[1]",
+      "stability": "Fragile",
+      "positional": true,
+      "pages": 59,
+      "seenOn": "https://www.gradientai.com/"
+    },
+    {
+      "kind": "button",
+      "words": [
+        "Open About Us"
+      ],
+      "region": "header",
+      "xpath": "(//button[normalize-space()='Close About Us Open About Us'])[1]",
+      "stability": "Fragile",
+      "positional": true,
+      "pages": 59,
+      "seenOn": "https://www.gradientai.com/"
+    }
+  ]
+}
